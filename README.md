@@ -1,6 +1,10 @@
 # 🌀 VoidPortals Add-on for BentoBox
+
+<!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
+[![Servers](https://download.bentobox.world/badge/VoidPortals/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/VoidPortals/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/VoidPortals/mc.svg)](https://download.bentobox.world/)
+
 [![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
-[![Build Status](https://ci.codemc.org/buildStatus/icon?job=BentoBoxWorld/VoidPortals)](https://ci.codemc.org/job/BentoBoxWorld/job/VoidPortals/)
+[![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/VoidPortals)](https://ci.codemc.io/job/BentoBoxWorld/job/VoidPortals/)
 
 ## 🔍 What is VoidPortals?
 
@@ -52,7 +56,7 @@ mvn clean package        # build the shaded jar into target/
 mvn test                 # run the JUnit 5 / MockBukkit test suite
 ```
 
-Nightly builds are available from the [Jenkins Server](https://ci.codemc.org/job/BentoBoxWorld/job/VoidPortals/lastStableBuild/), and tagged releases from the [Releases tab](https://github.com/BentoBoxWorld/VoidPortals/releases).
+Nightly builds are available from the [Jenkins Server](https://ci.codemc.io/job/BentoBoxWorld/job/VoidPortals/lastStableBuild/), and tagged releases from the [Releases tab](https://github.com/BentoBoxWorld/VoidPortals/releases).
 
 ---
 
